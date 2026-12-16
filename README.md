@@ -3,8 +3,8 @@
 A [Palomar](https://palomar-registry.org/) submission of a complete Lean 4 / Mathlib proof of a
 bound of F. R. K. Chung and R. L. Graham (1975) on the multicolour Ramsey number of the 4-cycle,
 from [Erdős problem #555](https://www.erdosproblems.com/555): $R_k(C_4) \le k^2 + k + 1$ for
-every $k \ge 2$. Chung and Graham state this bound as a corollary without proof. The first
-written proof is in an earlier paper of Chung (1974). The question of problem #555, the exact
+every $k \ge 2$. Chung and Graham state this bound as a corollary without proof. The earliest
+written proof we know of is in an earlier paper of Chung (1974). The question of problem #555, the exact
 value of $R_k(C_{2n})$, is open, and this entry does not address it.
 
 Submissions go through the form at https://submit.palomar-registry.org/.
