@@ -88,7 +88,7 @@ $G_c$.
    gives the contradiction.
 
 This is the argument of Theorem 5 of F. R. K. Chung, *On triangular and cyclic Ramsey numbers
-with k colors* (1974), the first written proof of the bound: a counting argument whose equality
+with k colors* (1974), the earliest written proof of the bound that we know of: a counting argument whose equality
 case is ruled out by the friendship theorem.
 
 Step 5 is `regular_friendship` in `Erdos555ChungGraham/Counting.lean`. That lemma and the

@@ -14,7 +14,7 @@ public import Mathlib
 Let `R_k(C₄)` be the least `m` such that every colouring of the edges of the complete graph `K_m`
 with `k` colours contains a monochromatic 4-cycle. Erdős Problem #555 asks to determine
 `R_k(C_{2n})`. Chung and Graham (J. Combin. Theory Ser. B 18 (1975), 164–169, Corollary 1)
-stated that `R_k(C₄) ≤ k² + k + 1` for `k > 1`, without proof. The first written proof is
+stated that `R_k(C₄) ≤ k² + k + 1` for `k > 1`, without proof. The earliest written proof we know of is
 Theorem 5 of F. R. K. Chung, *On triangular and cyclic Ramsey numbers with k colors* (Lecture
 Notes in Math. 406, Springer, 1974):
 
